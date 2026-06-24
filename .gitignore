@@ -1,0 +1,20 @@
+# Virtual environments
+eda_env/
+dtale_env/
+.venv/
+venv/
+
+# Python cache and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated data and reports
+sales_data.csv
+ydata_report.html
+sweetviz_report.html
+
+# Local environment files
+.env
+.env.*
